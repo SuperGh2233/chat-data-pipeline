@@ -1,0 +1,54 @@
+{
+  "strategy": "content_key_seq",
+  "ingest": {
+    "pc_day1": {
+      "read": 254,
+      "inserted": 254,
+      "ignored": 0,
+      "skipped_by_watermark": 0
+    },
+    "pc_day2": {
+      "read": 369,
+      "inserted": 115,
+      "ignored": 254,
+      "skipped_by_watermark": 0
+    },
+    "phone_full": {
+      "read": 369,
+      "inserted": 0,
+      "ignored": 369,
+      "skipped_by_watermark": 0
+    },
+    "pc_day2_edited": {
+      "read": 369,
+      "inserted": 1,
+      "ignored": 368,
+      "skipped_by_watermark": 0
+    }
+  },
+  "clean": {
+    "raw_rows": 370,
+    "after_latest_version": 369,
+    "masked": {
+      "价格": 56,
+      "手机号": 18
+    },
+    "structure": {
+      "去掉的结尾客户轮": 22,
+      "合并进上一轮的消息": 5
+    },
+    "conversations": 40,
+    "turns": 342,
+    "audit": {
+      "conversations": 40,
+      "bad_turn_order": 0,
+      "leaks": {
+        "身份证号": 0,
+        "手机号": 0,
+        "邮箱": 0,
+        "价格": 0
+      }
+    }
+  },
+  "output_sha256": "1b44ba12ba4db6c07d432f9816cd45a6b882160c5a7e16bec5ef73b324f4859d"
+}
