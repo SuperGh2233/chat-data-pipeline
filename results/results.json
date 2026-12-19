@@ -1,0 +1,610 @@
+[
+  {
+    "expected": 254,
+    "rows": 508,
+    "duplicates": 254,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠",
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "同一文件跑两次",
+    "strategy": "naive",
+    "steps": [
+      {
+        "read": 254,
+        "inserted": 254,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 254,
+        "inserted": 254,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 254,
+    "rows": 254,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "同一文件跑两次",
+    "strategy": "source_key",
+    "steps": [
+      {
+        "read": 254,
+        "inserted": 254,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 254,
+        "inserted": 0,
+        "ignored": 254,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 254,
+    "rows": 254,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "同一文件跑两次",
+    "strategy": "watermark",
+    "steps": [
+      {
+        "read": 254,
+        "inserted": 254,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 254,
+        "inserted": 0,
+        "ignored": 0,
+        "skipped_by_watermark": 254
+      }
+    ]
+  },
+  {
+    "expected": 254,
+    "rows": 251,
+    "duplicates": 0,
+    "missing": 3,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "同一文件跑两次",
+    "strategy": "content_key",
+    "steps": [
+      {
+        "read": 254,
+        "inserted": 251,
+        "ignored": 3,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 254,
+        "inserted": 0,
+        "ignored": 254,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 254,
+    "rows": 254,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "同一文件跑两次",
+    "strategy": "content_key_seq",
+    "steps": [
+      {
+        "read": 254,
+        "inserted": 254,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 254,
+        "inserted": 0,
+        "ignored": 254,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 623,
+    "duplicates": 254,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠",
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "增量导出有重叠，含迟到消息",
+    "strategy": "naive",
+    "steps": [
+      {
+        "read": 254,
+        "inserted": 254,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 369,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "增量导出有重叠，含迟到消息",
+    "strategy": "source_key",
+    "steps": [
+      {
+        "read": 254,
+        "inserted": 254,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 115,
+        "ignored": 254,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 364,
+    "duplicates": 0,
+    "missing": 5,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "增量导出有重叠，含迟到消息",
+    "strategy": "watermark",
+    "steps": [
+      {
+        "read": 254,
+        "inserted": 254,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 110,
+        "ignored": 0,
+        "skipped_by_watermark": 259
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 366,
+    "duplicates": 0,
+    "missing": 3,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "增量导出有重叠，含迟到消息",
+    "strategy": "content_key",
+    "steps": [
+      {
+        "read": 254,
+        "inserted": 251,
+        "ignored": 3,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 115,
+        "ignored": 254,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 369,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "增量导出有重叠，含迟到消息",
+    "strategy": "content_key_seq",
+    "steps": [
+      {
+        "read": 254,
+        "inserted": 254,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 115,
+        "ignored": 254,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 738,
+    "duplicates": 369,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠",
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "换设备重新导出",
+    "strategy": "naive",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 738,
+    "duplicates": 369,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠",
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "换设备重新导出",
+    "strategy": "source_key",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 738,
+    "duplicates": 369,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠",
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "换设备重新导出",
+    "strategy": "watermark",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 366,
+    "duplicates": 0,
+    "missing": 3,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "换设备重新导出",
+    "strategy": "content_key",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 366,
+        "ignored": 3,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 0,
+        "ignored": 369,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 369,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "换设备重新导出",
+    "strategy": "content_key_seq",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 0,
+        "ignored": 369,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 738,
+    "duplicates": 369,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠",
+      "课程价格是4599元，今天报名再减 200"
+    ],
+    "scenario": "上游改了一条消息",
+    "strategy": "naive",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      }
+    ],
+    "edit_outcome": "新旧各一行"
+  },
+  {
+    "expected": 369,
+    "rows": 369,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "上游改了一条消息",
+    "strategy": "source_key",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 0,
+        "ignored": 369,
+        "skipped_by_watermark": 0
+      }
+    ],
+    "edit_outcome": "只有旧文本"
+  },
+  {
+    "expected": 369,
+    "rows": 369,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "上游改了一条消息",
+    "strategy": "watermark",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 0,
+        "ignored": 0,
+        "skipped_by_watermark": 369
+      }
+    ],
+    "edit_outcome": "只有旧文本"
+  },
+  {
+    "expected": 369,
+    "rows": 367,
+    "duplicates": 1,
+    "missing": 3,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠",
+      "课程价格是4599元，今天报名再减 200"
+    ],
+    "scenario": "上游改了一条消息",
+    "strategy": "content_key",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 366,
+        "ignored": 3,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 1,
+        "ignored": 368,
+        "skipped_by_watermark": 0
+      }
+    ],
+    "edit_outcome": "新旧各一行"
+  },
+  {
+    "expected": 369,
+    "rows": 370,
+    "duplicates": 1,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠",
+      "课程价格是4599元，今天报名再减 200"
+    ],
+    "scenario": "上游改了一条消息",
+    "strategy": "content_key_seq",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      },
+      {
+        "read": 369,
+        "inserted": 1,
+        "ignored": 368,
+        "skipped_by_watermark": 0
+      }
+    ],
+    "edit_outcome": "新旧各一行"
+  },
+  {
+    "expected": 369,
+    "rows": 369,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "同一秒两条相同消息",
+    "strategy": "naive",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 369,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "同一秒两条相同消息",
+    "strategy": "source_key",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 369,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "同一秒两条相同消息",
+    "strategy": "watermark",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 366,
+    "duplicates": 0,
+    "missing": 3,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "同一秒两条相同消息",
+    "strategy": "content_key",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 366,
+        "ignored": 3,
+        "skipped_by_watermark": 0
+      }
+    ]
+  },
+  {
+    "expected": 369,
+    "rows": 369,
+    "duplicates": 0,
+    "missing": 0,
+    "edited_texts": [
+      "课程价格是3999元，本周报名有优惠"
+    ],
+    "scenario": "同一秒两条相同消息",
+    "strategy": "content_key_seq",
+    "steps": [
+      {
+        "read": 369,
+        "inserted": 369,
+        "ignored": 0,
+        "skipped_by_watermark": 0
+      }
+    ]
+  }
+]
