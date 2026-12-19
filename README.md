@@ -32,7 +32,10 @@ python3 experiment.py            # 打印对比表，写入 results/
 | `pipeline.py` | 原始层入库，5 种去重策略，每个文件一个事务 |
 | `experiment.py` | 跑全部场景 × 策略，输出对比表 |
 | `tests/test_ingest.py` | 9 个单元测试，覆盖每种策略的成功和失败情况 |
-| `docs/blog-draft.mdx` | 博客草稿 |
+
+## 相关文章
+
+[聊天记录重复导入一次，为什么不该多一行](https://supergh2233.github.io/blog/chat-ingest-dedup-keys/)：这组实验的完整分析。
 
 ## 还没做
 
